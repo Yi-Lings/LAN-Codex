@@ -16,8 +16,10 @@
 
 ## 下载
 
+以下两端来自同一版 v1.0.3。请先在 Windows 上确认 ChatGPT / Codex 客户端可正常登录使用，并保存未发送的内容。只在可信的专用局域网内启动服务；手机也可直接扫码使用浏览器。
+
 - Windows 电脑：[下载 LAN Codex 安装包](https://github.com/Yi-Lings/LAN-Codex/releases/download/v1.0.3/LAN-Codex-Setup-1.0.3.exe)
-- Android 手机：[下载 Lan-gpt.apk](https://github.com/Yi-Lings/LAN-Codex/releases/latest/download/Lan-gpt.apk)
+- Android 手机：[下载 Lan-gpt.apk](https://github.com/Yi-Lings/LAN-Codex/releases/download/v1.0.3/Lan-gpt.apk)
 - 查看全部版本：[GitHub Releases](https://github.com/Yi-Lings/LAN-Codex/releases)
 
 Windows 安装包已带好运行环境，普通用户不需要另外安装 Node.js。手机也可以直接扫描电脑端显示的二维码，用浏览器打开；Android APK 是可选的。
